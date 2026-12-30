@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://60pmq1wtvx32"]
+
+[ext_resource type="PackedScene" uid="uid://dhhtgbbrrilmf" path="res://player.tscn" id="1_rupst"]
+
+[node name="Playground" type="Node2D" unique_id=1205547116]
+
+[node name="Player" parent="." unique_id=2004594743 instance=ExtResource("1_rupst")]
+position = Vector2(321, 183)
+move_speed = 100.0
